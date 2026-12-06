@@ -8,7 +8,7 @@ I love mathematics for the structure it reveals, and I care most about why a res
 
 - I'm currently working on [real-time-manim][3], a Vulkan-accelerated rendering engine co-written with Tagin_T, designed to push the boundary of ManimCE/GL. It's the base render engine of Manteraction, my concept for an interactive [Manim][4] building app.
 
-- I can be contacted via [nicholas.t.e838@gmail.com](mailto:nicholas.t.e838@gmail.com).
+- I can be contacted via [PiToTheOneHalvth@gmail.com](PiToTheOneHalvth@gmail.com).
 
 -----
 We are hiring people for building Manteraction! Please contact me if you like to help!
