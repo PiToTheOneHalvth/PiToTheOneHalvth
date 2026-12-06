@@ -6,8 +6,6 @@ I'm Yingkai Nicky Niu, a high-school student from Shanghai (class of 2028) and f
 
 I mostly ask and answer questions in (most common first):
 
-I can be mainly seen in either asking or answering question under(from the most common to most rare):
-
 1. integration:```integration```,  ```complex-analysis```, ```analysis```,```special-functions```,```contour-integration```, and other advanced integration tags.
 
 2. linear algebra: ```linear-algebra```, ```linear-transformations```,and probably some matrix-related tags.
