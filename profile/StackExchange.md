@@ -9,7 +9,7 @@ this is my real-time-manim package for Manim rendering. Feel free to have a star
 
 https://pypi.org/project/real-time-manim/
 
-I can be contacted by nicholas.t.e838@gmail.com.
+I can be contacted by [PiToTheOneHalvth@gmail.com](PiToTheOneHalvth@gmail.com).
 
 PHAP 28’
 
